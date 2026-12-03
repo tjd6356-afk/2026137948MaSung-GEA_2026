@@ -42,7 +42,7 @@ public class Fighter
         }
         else
         {
-        return false;
+            return false;
         }
     }
 }
